@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Tran Minh Tien | Cybersecurity Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            padding: 20px;
+            background: #020617;
+            text-align: center;
+        }
+
+        nav a {
+            color: #38bdf8;
+            margin: 12px;
+            text-decoration: none;
+        }
+
+        header {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #38bdf8;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #38bdf8;
+        }
+
+        section {
+            max-width: 1050px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #f8fafc;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(150px, 1fr)
+            );
+            gap: 15px;
+        }
+
+        .stat {
+            text-align: center;
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .stat strong {
+            display: block;
+            color: #38bdf8;
+            font-size: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 10px 18px;
+            margin: 5px 5px 5px 0;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        footer {
+            text-align: center;
+            background: #020617;
+            padding: 25px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>TRAN MINH TIEN</h1>
+
+    <h2>Aspiring Penetration Tester</h2>
+
+    <p>
+        Cybersecurity Student |
+        Web & Network Security
+    </p>
+
+    <p>
+        Cao Thang Technical College
+    </p>
+
+    <a class="btn"
+       href="https://github.com/minhtien-cyber"
+       target="_blank" rel="noopener">
+        GitHub Profile
+    </a>
+
+    <a class="btn" href="#projects">
+        View My Projects
+    </a>
+</header>
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am an Information Technology student
+        specializing in computer networking,
+        with a strong interest in penetration
+        testing and cybersecurity.
+    </p>
+
+    <p>
+        My goal is to develop practical skills
+        in vulnerability assessment, web security,
+        network security and technical reporting.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat">
+            <strong>8.23/10</strong>
+            Two-year GPA
+        </div>
+
+        <div class="stat">
+            <strong>4/5</strong>
+            Scholarship Semesters
+        </div>
+
+        <div class="stat">
+            <strong>2</strong>
+            Faculty Informatics Olympiads
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="card">
+        <h3>Security Tools</h3>
+        <p>
+            Lab experience: Burp Suite, Nmap,
+            OWASP ZAP, Wireshark and FortiGate.
+        </p>
+        <p>
+            Basic experience: SmartScanner
+            and Wapiti.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Network Security</h3>
+        <p>
+            DHCP Snooping, Dynamic ARP Inspection,
+            Port Security, VLAN, OSPF, NAT,
+            HSRP and IP SLA.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Operating Systems</h3>
+        <p>
+            Parrot OS, Debian,
+            Windows Server and VirtualBox.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Programming & Database</h3>
+        <p>Basic PHP, C++, HTML, CSS and SQL Server.</p>
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2>Featured Projects</h2>
+
+    <div class="card">
+
+        <h3>01. Web Application Security</h3>
+
+        <p>
+            Web reconnaissance, vulnerability
+            scanning and authentication testing
+            in a controlled lab environment.
+        </p>
+
+        <p>
+            Tools: Burp Suite, Nmap,
+            OWASP ZAP, SmartScanner, Wapiti.
+        </p>
+
+        <a class="btn"
+        href="https://github.com/minhtien-cyber/Cybersecurity-Portfolio/tree/main/01-Web-Application-Security"
+        target="_blank" rel="noopener">
+            View Project & Report
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <h3>02. Session Hijacking & MITM</h3>
+
+        <p>
+            Academic project studying session
+            vulnerabilities, HTTP traffic analysis
+            and session protection mechanisms.
+        </p>
+
+        <p>
+            Tools: Wireshark, Parrot OS,
+            PHP and VirtualBox.
+        </p>
+
+        <a class="btn"
+        href="https://github.com/minhtien-cyber/Cybersecurity-Portfolio/tree/main/02-Session-Hijacking"
+        target="_blank" rel="noopener">
+            View Project & Report
+        </a>
+
+    </div>
+
+    
+
+    <div class="card">
+
+        <h3>03. Cisco Networking & Security Labs</h3>
+
+        <p>
+            Layer 2 security, IPv4/IPv6 routing,
+            OSPF, packet analysis and gateway
+            redundancy testing.
+        </p>
+
+        <p>
+            Topics: DHCP Snooping, DAI,
+            Port Security, HSRP and IP SLA.
+        </p>
+
+        <a class="btn"
+        href="https://github.com/minhtien-cyber/Cybersecurity-Portfolio/tree/main/04-Networking-Labs"
+        target="_blank" rel="noopener">
+            View Cisco Reports
+        </a>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Location: Ho Chi Minh City, Vietnam</p>
+
+    <a class="btn"
+       href="mailto:tranminhtien28.10zxc@gmail.com">
+        Email Me
+    </a>
+
+    <a class="btn"
+       href="https://github.com/minhtien-cyber"
+       target="_blank" rel="noopener">
+        GitHub
+    </a>
+
+</section>
+
+<footer>
+    <p>
+        All security testing was performed
+        in controlled academic environments.
+    </p>
+    <p>
+        © 2026 Tran Minh Tien |
+        Cybersecurity Portfolio
+    </p>
+</footer>
+
+</body>
+</html>
